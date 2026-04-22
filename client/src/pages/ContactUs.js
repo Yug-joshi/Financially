@@ -4,7 +4,7 @@ import api from '../services/api';
 import Layout from '../components/Layout';
 
 const DEFAULT_CONTACT = {
-    email: 'support@smartsip.com',
+    email: 'support@financially.com',
     phone: '+91 88797 53917',
     address: '123 Financial District, Trading Tower',
     supportText: 'If you have any questions, need support, or have generic inquiries, feel free to reach out to our administration team.'

@@ -14,7 +14,7 @@ const Loader = ({ type = 'full', message = 'Fetching data...' }) => {
             <div className="loader-container">
                 <img 
                     src={require('../assets/logo.png')} 
-                    alt="Smart SIP Logo" 
+                    alt="Financially Logo" 
                     className="loader-logo"
                 />
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px' }}>

@@ -12,7 +12,7 @@ const Login = () => {
     const navigate = useNavigate();
 
     useEffect(() => {
-        document.title = "Smart SIP | Login";
+        document.title = "Financially | Login";
     }, []);
 
 
@@ -61,7 +61,7 @@ const Login = () => {
                     <div style={{ marginBottom: '2rem' }}>
                         <img 
                             src={require('../assets/logo.png')} 
-                            alt="Smart SIP Logo" 
+                            alt="Financially Logo" 
                             style={{ width: '265px', height: '265px', objectFit: 'contain' }}
                         />
                     </div>

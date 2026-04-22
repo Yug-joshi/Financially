@@ -24,8 +24,8 @@ const allowedOrigins = [
   'http://localhost:5173',
   process.env.FRONTEND_URL,
   'https://fin-trade.netlify.app',
-  "https://smartsip.co.in",
-  "https://www.smartsip.co.in"
+  "https://financially.co.in",
+  "https://www.financially.co.in"
 ].filter(Boolean);
 
 app.use(cors({

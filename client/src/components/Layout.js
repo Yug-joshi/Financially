@@ -52,7 +52,7 @@ const Layout = ({ children, title }) => {
     }, [darkMode]);
 
     useEffect(() => {
-        document.title = title ? `Smart SIP | ${title}` : "Smart SIP";
+        document.title = title ? `Financially | ${title}` : "Financially";
     }, [title]);
 
     return (
