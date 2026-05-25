@@ -44,5 +44,5 @@ To get a local copy up and running, follow these simple steps.
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/Yug-joshi/Financially.git](https://github.com/Yug-joshi/Financially.git)
+git clone [https://github.com/Yug-joshi/Financially.git]
 cd Financially
